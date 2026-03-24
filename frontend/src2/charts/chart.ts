@@ -364,7 +364,7 @@ function makeChart(name: string) {
 
 	function addLimitOperation(query: Query) {
 		if (chart.doc.config.limit) {
-			query.addLimit(chart.doc.config.limit)
+			// query.addLimit(chart.doc.config.limit)
 		}
 	}
 
